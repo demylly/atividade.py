@@ -7,15 +7,15 @@ while True:
     print("4 - Sair")
     opcao = int(input("Escolha a dificuldade: "))
     if opcao == 1:
-        sorteio_max = 10
+        sorteio_max = 50
         tentativas_max = 3
         print("Modo Fácil selecionado")
     elif opcao == 2:
-        sorteio_max = 20
+        sorteio_max = 100
         tentativas_max = 3
         print("Modo Médio selecionado")
     elif opcao == 3:
-        sorteio_max = 50
+        sorteio_max = 150
         tentativas_max = 3
         print("Modo Difícil selecionado")
     elif opcao == 4:
